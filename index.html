@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yeon-Seon Jeon</title>
+<meta name="description" content="Yeon-Seon Jeon, PhD. Ecotoxicologist studying how natural and anthropogenic stressors change wild animals.">
+<style>
+  :root{
+    --ink:#1a1a1a; --muted:#5e5e5e; --faint:#8a8a8a;
+    --rule:#e2e0db; --bg:#fbfaf7; --card:#ffffff; --accent:#1f5f4f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ink:#ececea; --muted:#a8a6a1; --faint:#807e7a;
+           --rule:#2e2d2a; --bg:#121211; --card:#191918; --accent:#7fc0ab; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink);
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px; margin:0 auto; padding:0 24px}
+  header{padding:72px 0 34px}
+  h1{font-size:2.3rem; line-height:1.15; margin:0 0 6px; letter-spacing:-.02em}
+  .sub{color:var(--muted); font-size:1.02rem; margin:0}
+  .hrow{display:flex; align-items:center; gap:26px; margin:0 0 24px}
+  .hrow > div{flex:1 1 auto}
+  .portrait{width:132px; height:132px; flex:0 0 auto; border-radius:9px; object-fit:cover; display:block}
+  .lede{font-size:1.14rem; line-height:1.55; margin:0 0 14px}
+  section{padding:38px 0; border-top:1px solid var(--rule)}
+  h2{font-size:.74rem; letter-spacing:.11em; text-transform:uppercase;
+     color:var(--faint); font-weight:600; margin:0 0 20px}
+  h3{font-size:1.02rem; margin:0 0 4px; font-weight:600}
+  p{margin:0 0 15px}
+  .muted{color:var(--muted)} .small{font-size:.94rem}
+  a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+  a:hover{border-bottom-color:var(--accent)}
+  .meta{color:var(--faint); font-size:.82rem; margin:3px 0 0}
+
+  /* text with a small picture beside it */
+  .withpic{overflow:hidden}
+  .withpic > figure{float:right; width:252px; margin:5px 0 16px 30px}
+  figure{margin:0}
+  img{display:block; width:100%; height:auto; border-radius:7px; background:var(--card)}
+  figcaption{color:var(--faint); font-size:.82rem; line-height:1.45; margin-top:7px}
+
+  /* paired publications */
+  .theme{font-size:.74rem; letter-spacing:.07em; text-transform:uppercase; color:var(--accent);
+         margin:26px 0 10px; font-weight:600}
+  .theme:first-of-type{margin-top:0}
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+  .strip{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:30px}
+  .strip.sq img{aspect-ratio:1/1; object-fit:cover; object-position:center 35%}
+  .pub{background:var(--card); border:1px solid var(--rule); border-radius:7px; padding:14px 16px}
+  .pub h3{font-size:.94rem; line-height:1.4}
+
+  .path{display:flex; flex-wrap:wrap; gap:9px; align-items:center;
+        margin:0 0 18px; color:var(--muted); font-size:.94rem}
+  .path span{background:var(--card); border:1px solid var(--rule); border-radius:20px; padding:4px 12px; white-space:nowrap}
+  .path i{font-style:normal; color:var(--faint)}
+  .links{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:0 0 16px}
+  .links a{display:block; background:var(--card); border:1px solid var(--rule);
+           border-radius:7px; padding:12px 15px; border-bottom:1px solid var(--rule)}
+  .links a:hover{border-color:var(--accent)}
+  .links b{display:block; font-weight:600; font-size:.94rem}
+  .links em{font-style:normal; color:var(--faint); font-size:.82rem}
+  footer{padding:32px 0 60px; border-top:1px solid var(--rule); color:var(--faint); font-size:.82rem}
+  @media (max-width:640px){
+    .pair, .strip{grid-template-columns:1fr}
+    .withpic{display:flex; flex-direction:column}
+    .withpic > figure{float:none; width:auto; order:2; margin:18px auto 0}
+    .withpic figure{max-width:300px; margin-left:auto; margin-right:auto}
+    .strip.sq figure{max-width:190px; margin-left:auto; margin-right:auto}
+    header{padding:48px 0 26px} h1{font-size:1.9rem}
+    .hrow{gap:18px} .portrait{width:104px; height:104px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="hrow">
+    <div>
+      <h1>Yeon-Seon Jeon</h1>
+      <p class="sub">PhD &middot; Freelance ecotoxicologist &middot; Canada, Korea, and Japan</p>
+      <p class="small" style="margin:7px 0 0"><a href="Yeon-Seon_Jeon_CV.pdf">Curriculum vitae (PDF)</a> &middot; <a href="mailto:yeonseon.jeon@outlook.com">yeonseon.jeon@outlook.com</a></p>
+    </div>
+    <img class="portrait" src="portrait.jpg" alt="Yeon-Seon Jeon">
+  </div>
+  <p class="lede">For my whole career, I have looked at how natural and human-made stressors change wild animals.</p>
+  <p class="lede muted">Lately, that has meant endocrine-disrupting chemicals in early-life-stage birds, with their effects read at several biological levels at once. Comparing responses across sexes, species, and life stages is what taught me how much standardization matters.</p>
+</header>
+
+<section>
+  <div class="withpic">
+    <h2>The path</h2>
+      <div class="path">
+        <span>Environmental engineering</span><i>&rarr;</i>
+        <span>Molecular ecology</span><i>&rarr;</i>
+        <span>Ecotoxicology</span>
+      </div>
+      <figure>
+      <img src="field-egret.jpg" alt="Yeon-Seon Jeon taking a blood sample from an egret chick during a field survey">
+      <figcaption>Taking blood samples and photographing individuals for the Study on DNA Barcode and Phylogeny of Korean Birds, 2013.</figcaption>
+    </figure>
+      <p>I trained first as an environmental engineer at Ewha Womans University, then spent a master&rsquo;s there on population genetics and phylogenetics of freshwater fish, then moved to McGill for a PhD on avian ecotoxicology.</p>
+      <p>On the EcoToxChip and ExpressAnalyst projects, that mixed background turned into a job of its own: I was the bridge between the biologists and the computer scientists. Meetings would end with each side still not understanding what the other needed, and I would translate between them afterward.</p>
+    
+  </div>
+</section>
+
+<section>
+  <h2>Selected work</h2>
+
+  <p class="theme">Species extrapolation: can a lab model stand in for a wild bird?</p>
+  <div class="pair">
+    <div class="pub">
+      <h3>Hepatic transcriptomic responses to ethinylestradiol in embryonic Japanese quail and double-crested cormorant</h3>
+      <p class="meta"><strong>Jeon</strong>, Sangiovanni, Boulanger, Crump, et al. &middot; <em>Environ. Toxicol. Chem.</em> (2024)</p>
+    </div>
+    <div class="pub">
+      <h3>Hepatic transcriptomic responses to benzo[a]pyrene in early-life stage Japanese quail and double-crested cormorant</h3>
+      <p class="meta">Sangiovanni, <strong>Jeon</strong>, Crump, Head &middot; <em>Environ. Toxicol. Chem.</em> (2026)</p>
+    </div>
+  </div>
+  <p class="small muted" style="margin-top:10px">How much of what we learn from Japanese quail, the standard laboratory bird, can be carried over to a wild species like the double-crested cormorant.</p>
+
+  <div class="strip sq" style="margin-top:20px">
+    <figure>
+      <img src="dcco-colony.jpg" alt="Double-crested cormorant colony nesting in a bare tree with gulls flying around it">
+      <figcaption>A double-crested cormorant colony, April 2019. The wild half of that comparison.</figcaption>
+    </figure>
+    <figure>
+      <img src="dcco-team.jpg" alt="Three researchers in survival suits walking toward a cormorant nesting colony">
+      <figcaption>Collecting cormorant eggs with the field team, April 2019.</figcaption>
+    </figure>
+  </div>
+
+  <p class="theme">Sex and life stage</p>
+  <div class="pair">
+    <div class="pub">
+      <h3>Hepatic transcriptomic responses to ethinylestradiol in two life stages of Japanese quail</h3>
+      <p class="meta"><strong>Jeon</strong>, Head, Basu, Boulanger, Ewald, et al. &middot; <em>Environ. Toxicol. Chem.</em> (2022)</p>
+    </div>
+    <div class="pub">
+      <h3>Sex-(in)dependent signatures of estrogen exposure in embryonic Japanese quail</h3>
+      <p class="meta"><strong>Jeon</strong>, Madogwe, Boulanger, Duggavathi, Crump, Head &middot; in review</p>
+    </div>
+  </div>
+
+  <p class="theme">Reading several biological levels at once</p>
+  <div class="pair">
+    <div class="pub">
+      <h3>Consideration of metabolomics and transcriptomics data in the context of using avian embryos for toxicity testing</h3>
+      <p class="meta">Legrand, <strong>Jeon</strong>, Basu, Hecker, Crump, Xia, et al. &middot; <em>Comp. Biochem. Physiol. C</em> (2022)</p>
+    </div>
+    <div class="pub">
+      <h3>Perfluorodecanoic acid and embryonic Japanese quail: physiological and endocrine changes at transcriptomic, metabolomic, histological, and apical levels</h3>
+      <p class="meta"><strong>Jeon</strong>, Hopkins, McKinney, Head, Peters, Letcher, Fernie &middot; in preparation for <em>ACS ES&amp;T Toxicology</em></p>
+    </div>
+  </div>
+
+  <p class="theme">Tools for species without a reference genome</p>
+  <div class="pub">
+    <h3>ExpressAnalyst: A unified platform for RNA-sequencing analysis in non-model species</h3>
+    <p class="meta">Liu, Ewald, Pang, Legrand, <strong>Jeon</strong>, et al. &middot; <em>Nature Communications</em> 14, 2995 (2023)</p>
+  </div>
+  <p class="small muted" style="margin-top:10px">Most species have no reference genome. ExpressAnalyst runs the standard reference-based workflows, and a Seq2Fun module that analyzes RNA-seq data without one.</p>
+
+  <p class="theme">Molecular ecology</p>
+  <div class="pair">
+    <div class="pub">
+      <h3>Genetic patterns reveal northward range expansion and cryptic diversity in the Nalbant&rsquo;s spined loach</h3>
+      <p class="meta"><strong>Jeon</strong>, Ko, Vasil&rsquo;eva, Won &middot; <em>Systematics and Biodiversity</em> (2020)</p>
+    </div>
+    <div class="pub">
+      <h3>Anthropogenic habitat interconnection provokes homogenization of allopatric freshwater fish</h3>
+      <p class="meta">Heo, <strong>Jeon</strong>, Ko, Won &middot; <em>Hydrobiologia</em> (2022)</p>
+    </div>
+  </div>
+
+  <div class="strip sq">
+    <figure>
+      <img style="object-position:center bottom" src="lab-drilling.jpg" alt="Drilling a Japanese quail egg before injecting a test chemical">
+      <figcaption>Drilling a quail egg before injection, December 2020. Every exposure experiment starts here.</figcaption>
+    </figure>
+    <figure>
+      <img style="object-position:center 12%" src="lab-embedding.jpg" alt="Embedding tissue in paraffin for histological analysis">
+      <figcaption>Embedding tissue for histology, December 2020.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="withpic"><figure>
+      <img src="ubck-cheongsan.jpg" alt="Group photo of the University Birding Clubs of Korea survey team on Cheongsan Island, 2013">
+      <figcaption>The Cheongsan Island survey team, 2013.</figcaption>
+    </figure>
+
+    <div>
+      <h2>Building things with people in them</h2>
+      <p>Before I organized data, I organized people. Two birding clubs, a year as president of each.</p>
+      <h3 style="margin-top:20px">President, University Birding Clubs of Korea (2013)</h3>
+      <p class="small muted">UBCK is an inter-university wild bird research and birdwatching club in South Korea, founded in 1982, which brings students together to study how human activity affects wild birds and their habitats across the country. As president, I ran its lectures, workshops, birding contest, and yearly conference. I directed nationwide surveys, including the Cheongsan Island survey, and published the annual report with funding from the LG Ever Green Foundation. I kept up partnerships with the Korea Marine Environment Management Corporation.</p>
+      <h3 style="margin-top:18px">President, Saerang, the Ewha Womans University Birding Club (2011&ndash;2012)</h3>
+      <p class="small muted">Workshops, bird walks, and an exhibition. A window-strike project that monitored collisions, rescued injured birds, and took data-driven proposals to the university. Ongdalsam, a campus water source for birds with a camera on it. Academic director of the Han River survey and director of the Seosan survey.</p>
+      <h3 style="margin-top:18px">Since then</h3>
+      <p class="small muted">Eight talks and eleven posters at SETAC North America, the Canadian Ecotoxicity Workshop, and related meetings. Coordinator with Let&rsquo;s Talk Science in Canada, writing self-paced science kits for homeschooling children and libraries. Mentor with Studying Abroad Graduates of Ewha since 2020, with the Korea Center for Women in Science, Engineering and Technology, and with students in the lab.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="withpic"><figure>
+      <img src="field-cuckoo.jpg" alt="Yeon-Seon Jeon holding a lesser cuckoo during sample collection">
+      <figcaption>Lesser cuckoo, Jeju Island, May 2025. Recording plumage color for morph assignment, and taking blood samples for genetic work.</figcaption>
+    </figure>
+
+    <div>
+      <h2>Why birds</h2>
+      <p>I joined a university birding club in 2010 expecting to enjoy watching birds with other people. What I spent most of those years watching was riverside habitat being dredged and flattened, and the birds that depended on it thinning out.</p>
+      <p>One long-billed plover (Class II endangered in Korea) feigned a broken wing to lead a bulldozer away from her nest. The bulldozer plowed the nest anyway. After that, I stopped treating birdwatching as a pastime.</p>
+      <p>The research followed from there. Birds are what I know how to find, catch, sample, and read, so birds are what my experiments are made of.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="withpic"><figure>
+      <img src="bird-painting.jpg" alt="Watercolor painting of a Daurian starling, a gift from a labmate">
+      <figcaption>Daurian starling, painted for me by a labmate from my master&rsquo;s.</figcaption>
+    </figure>
+
+    <div>
+      <h2>Bird name</h2>
+      <p>In the birding club, everyone had a bird name. Mine was the Daurian starling, a bird that moves between forest and city, flocks in large numbers with its own kind, and doesn&rsquo;t avoid the places people live. The name stuck, and a labmate from my master&rsquo;s later painted one for me.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Elsewhere</h2>
+  <div class="links">
+    <a href="https://scholar.google.com/citations?user=9gXU5VsAAAAJ&amp;hl=en"><b>Google Scholar</b><em>Publications and citations</em></a>
+    <a href="https://orcid.org/0000-0002-0590-2252"><b>ORCID</b><em>0000-0002-0590-2252</em></a>
+    <a href="https://www.researchgate.net/profile/Yeon-Seon-Jeon"><b>ResearchGate</b><em>Full texts</em></a>
+    <a href="https://www.linkedin.com/in/ysjeon/"><b>LinkedIn</b><em>Professional history</em></a>
+  </div>
+  <p class="small">Currently taking on remote research, data analysis, and writing collaborations.</p>
+</section>
+
+<footer>
+  Yeon-Seon Jeon &middot; Last updated December 2026
+</footer>
+
+</div>
+</body>
+</html>
